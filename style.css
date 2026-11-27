@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+}
+body .header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(13, 13, 249);
+}
+body .header nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+body .header nav a {
+  text-decoration: none;
+  color: black;
+}
+body .hero {
+  margin-top: 20px;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding-bottom: 20px;
+}
+body .hero h1 {
+  color: white;
+}
+body .hero .btn1 {
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+body .hero .btn2 {
+  background-color: black;
+  color: gray;
+  border-radius: 10px;
+  background-color: rgb(13, 13, 249);
+  padding: 10px;
+  color: white;
+}
+body .columns {
+  color: black;
+  display: grid;
+  background-color: rgb(231, 213, 213);
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  align-items: stretch;
+}
+body .columns .boxes {
+  border-top: 5px solid rgb(13, 13, 249);
+  padding: 16px;
+  background-color: white;
+  border-radius: 12px;
+}
+body .columns .boxes h2 {
+  text-align: center;
+}
+body .columns span {
+  display: block;
+  text-align: center;
+  color: rgb(13, 13, 249);
+  font-weight: bold;
+}
+body .shelves {
+  display: grid;
+  grid-column: 1/-1;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: max-content;
+  justify-content: center;
+  gap: 20px;
+}
+body .shelves .shelv {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+body .shelves .shelv:nth-child(1) {
+  border-left: 5px solid green;
+}
+body .shelves .shelv:nth-child(2) {
+  border-left: 5px solid orange;
+}
+body .shelves .shelv:nth-child(3) {
+  border-left: 5px solid red;
+}
+body .footer {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: white;
+}/*# sourceMappingURL=style.css.map */
